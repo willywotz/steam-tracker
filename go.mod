@@ -1,6 +1,6 @@
 module github.com/willywotz/steam-tracker
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/bwmarrin/snowflake v0.3.0
@@ -18,5 +18,5 @@ require (
 	github.com/mattn/go-isatty v0.0.19 // indirect
 	github.com/mattn/go-sqlite3 v1.14.28 // indirect
 	golang.org/x/sys v0.12.0 // indirect
-	golang.org/x/text v0.25.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
